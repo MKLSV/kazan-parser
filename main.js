@@ -1,6 +1,6 @@
 const TelegramApi = require('node-telegram-bot-api')
 const { scrapeFreePages } = require('./scraper')
-const token = "7534451530:AAF-CTdoal4XbC6WCyqlDDVS5DdagOnqUhc"
+const token = "7534451530:AAGxiFv0OiRLJ0w_utKo6HbYKJdVep3ezEY"
 
 const bot = new TelegramApi(token, { polling: true })
 
@@ -64,4 +64,5 @@ function sortData(data) {
 //     }
 
 // })
+
 
